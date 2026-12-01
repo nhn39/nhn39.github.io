@@ -5,7 +5,8 @@ const projects = [
         roles: ["Transcription", "Piano Performance", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/prokofiev.jpg",
         preview: "static/video/prokofiev.mp4",
-        fullVideo: "",
+        fullVideo:
+            "https://drive.google.com/file/d/173UV2B3o69m1cgV1Rs_KRa1PPpLPHiuo/view?usp=sharing",
     },
 
     {
@@ -14,7 +15,8 @@ const projects = [
         roles: ["Collaborative Piano"],
         thumbnail: "static/img/work_samples/beethoven.jpg",
         preview: "static/video/beethoven.mp4",
-        fullVideo: "",
+        fullVideo:
+            "https://drive.google.com/file/d/1xPRYaWs0OxowgeL25wzEH3NWRmOkuZRd/view?usp=sharing",
     },
 
     {
@@ -23,7 +25,8 @@ const projects = [
         roles: ["Piano Concerto", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/rachmaninoff.jpg",
         preview: "static/video/rachmaninoff.mp4",
-        fullVideo: "",
+        fullVideo:
+            "https://drive.google.com/file/d/1uyG_mb6FZ5uF8bQoqt1zbR4Zy-Xpf7E-/view?usp=drive_link",
     },
 
     {
