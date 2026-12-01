@@ -22,6 +22,27 @@
             <h1 class="portfolio-heading">Selected Works</h1>
 
             <section class="project-list" id="project-list"></section>
+            <!-- ===== VIDEO MODAL ===== -->
+
+            <div id="video-modal" class="video-modal" hidden>
+                <div class="video-modal-content">
+                    <button
+                        id="video-modal-close"
+                        class="video-modal-close"
+                        aria-label="Close video"
+                    >
+                        &times;
+                    </button>
+
+                    <iframe
+                        id="video-modal-player"
+                        title="Project video"
+                        allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+                        allowfullscreen
+                    >
+                    </iframe>
+                </div>
+            </div>
         </main>
 
         <script src="static/js/work_samples.js"></script>

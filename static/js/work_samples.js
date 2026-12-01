@@ -57,6 +57,8 @@ const projects = [
     },
 ];
 
+/* ===== LOAD PROJECTS ===== */
+
 function loadProjects() {
     const projectList = document.getElementById("project-list");
 
@@ -114,14 +116,21 @@ function loadProjects() {
 
 loadProjects();
 
+/* ===== CLICK AND LONG PRESS ===== */
+
 document.querySelectorAll(".project-row").forEach((row, index) => {
     let startTime;
     let startX;
     let startY;
     let pressTimer;
     let moved = false;
+    let pointerActive = false;
 
     row.addEventListener("pointerdown", (event) => {
+        if (event.button !== 0) return;
+
+        pointerActive = true;
+
         startTime = Date.now();
         startX = event.clientX;
         startY = event.clientY;
@@ -135,6 +144,8 @@ document.querySelectorAll(".project-row").forEach((row, index) => {
     });
 
     row.addEventListener("pointermove", (event) => {
+        if (!pointerActive) return;
+
         if (Math.abs(event.clientX - startX) > 10 || Math.abs(event.clientY - startY) > 10) {
             moved = true;
             clearTimeout(pressTimer);
@@ -142,22 +153,33 @@ document.querySelectorAll(".project-row").forEach((row, index) => {
         }
     });
 
-    row.addEventListener("pointerup", () => {
+    row.addEventListener("pointerup", (event) => {
+        if (!pointerActive) return;
+
+        pointerActive = false;
+
         clearTimeout(pressTimer);
         row.classList.remove("is-pressed");
 
         const duration = Date.now() - startTime;
 
-        if (!moved && duration < 200) {
+        if (!moved && (event.pointerType === "mouse" || duration < 200)) {
             const link = projects[index].fullVideo;
 
             if (link) {
-                window.location.href = link;
+                openProjectVideo(link);
             }
         }
     });
 
     row.addEventListener("pointercancel", () => {
+        pointerActive = false;
+        clearTimeout(pressTimer);
+        row.classList.remove("is-pressed");
+    });
+
+    row.addEventListener("pointerleave", () => {
+        pointerActive = false;
         clearTimeout(pressTimer);
         row.classList.remove("is-pressed");
     });
@@ -166,6 +188,23 @@ document.querySelectorAll(".project-row").forEach((row, index) => {
         event.preventDefault();
     });
 });
+
+/* ===== VIDEO NAVIGATION ===== */
+
+function openProjectVideo(link) {
+    const url = new URL(link);
+
+    // Google Drive: open popup player
+
+    if (url.hostname === "drive.google.com") {
+        openVideoModal(link);
+    }
+
+    // YouTube: open external website
+    else {
+        window.open(link, "_blank", "noopener,noreferrer");
+    }
+}
 
 /* ===== SYNCHRONIZED VIDEO PROGRESS ===== */
 
@@ -187,3 +226,81 @@ document.querySelectorAll(".project-row").forEach((row) => {
 
     updateProgress();
 });
+
+/* ===== VIDEO MODAL ===== */
+
+const videoModal = document.getElementById("video-modal");
+const videoPlayer = document.getElementById("video-modal-player");
+const videoClose = document.getElementById("video-modal-close");
+
+let previousOverflow = "";
+
+/* Convert Google Drive URL to embedded preview */
+
+function getEmbedUrl(link) {
+    const url = new URL(link);
+
+    if (url.hostname === "drive.google.com") {
+        const match = url.pathname.match(/\/file\/d\/([^/]+)/);
+
+        if (match) {
+            return `https://drive.google.com/file/d/${match[1]}/preview?autoplay=1`;
+        }
+    }
+
+    return link;
+}
+
+/* Open video modal */
+
+function openVideoModal(link) {
+    if (!videoModal || !videoPlayer || !videoClose) {
+        console.error("Video modal HTML is missing.");
+        return;
+    }
+
+    previousOverflow = document.body.style.overflow;
+
+    videoPlayer.src = getEmbedUrl(link);
+    videoModal.hidden = false;
+
+    document.body.style.overflow = "hidden";
+
+    videoClose.focus();
+}
+
+/* Close video modal */
+
+function closeVideoModal() {
+    videoModal.hidden = true;
+
+    // Stop full video playback
+
+    videoPlayer.src = "about:blank";
+
+    document.body.style.overflow = previousOverflow;
+}
+
+/* ===== MODAL CONTROLS ===== */
+
+if (videoModal && videoPlayer && videoClose) {
+    // Close button
+
+    videoClose.addEventListener("click", closeVideoModal);
+
+    // Click outside the player
+
+    videoModal.addEventListener("click", (event) => {
+        if (event.target === videoModal) {
+            closeVideoModal();
+        }
+    });
+
+    // Escape key
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && !videoModal.hidden) {
+            closeVideoModal();
+        }
+    });
+}
