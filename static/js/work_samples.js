@@ -50,7 +50,7 @@ const projects = [
     {
         title: "One Form Away",
         subtitle: "",
-        roles: ["Short Film", "Filming", "Editing"],
+        roles: ["Short Film", "StoryBoard", "Filming", "Editing"],
         thumbnail: "static/img/work_samples/one_form_away.jpg",
         preview: "static/video/one_form_away.mp4",
         fullVideo: "https://youtube.com/shorts/C2A4vhWWVY8?si=k3e5OmlSMdDFn9Nz",
