@@ -182,7 +182,7 @@ body.services-page {
 
 /* ===== PLAYBACK INDICATOR ===== */
 
-.project-background::after {
+/* .project-background::after {
     content: "";
     position: absolute;
     bottom: 0;
@@ -201,8 +201,34 @@ body.services-page {
 
     pointer-events: none;
     z-index: 100;
-}
+} */
+/* ===== PLAYBACK INDICATOR ===== */
 
+.project-background::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 100%;
+    height: 3px;
+
+    background: #e8c36a;
+
+    box-shadow:
+        0 0 8px rgba(232, 195, 106, 0.8),
+        0 0 16px rgba(232, 195, 106, 0.4);
+
+    opacity: 0;
+
+    transform: scaleX(var(--video-progress, 0));
+    transform-origin: left;
+
+    transition: opacity 0.3s ease;
+
+    pointer-events: none;
+    z-index: 100;
+}
 /* ===== DESKTOP HOVER EFFECT ===== */
 
 @media (hover: hover) and (pointer: fine) {
