@@ -127,7 +127,7 @@ document.querySelectorAll(".project-row").forEach((row, index) => {
         if (event.pointerType === "touch") {
             pressTimer = setTimeout(() => {
                 row.classList.add("is-pressed");
-            }, 100);
+            }, 200);
         }
     });
 
