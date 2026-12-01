@@ -460,3 +460,35 @@ body.services-page {
         aspect-ratio: auto;
     }
 }
+/* ===== MOBILE VIDEO MODAL ===== */
+
+@media (max-width: 768px) {
+    .video-modal {
+        padding: 0;
+        background: #000;
+        backdrop-filter: none;
+    }
+
+    .video-modal-content {
+        width: 100%;
+        max-width: none;
+        height: 100dvh;
+        aspect-ratio: auto;
+        box-shadow: none;
+    }
+
+    .video-modal-content iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: none;
+    }
+
+    .video-modal-close {
+        position: absolute;
+        top: 12px;
+        right: 15px;
+        z-index: 10;
+        font-size: 32px;
+    }
+}
