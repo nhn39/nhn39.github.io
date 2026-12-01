@@ -22,13 +22,13 @@ document.addEventListener("DOMContentLoaded", function () {
                     <a class="nav-link" href="projects.html">Projects</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="drawings.html">My Drawings</a>
+                <a class="nav-link" href="drawings.html">Drawings</a>
                 </li>
                 <li class="nav-item">
                 <a class="nav-link" href="astrophotography.html">Astrophotography</a>
                 </li>
                 <li class="nav-item">
-                <a class="nav-link" href="recordings.html">My recordings</a>
+                <a class="nav-link" href="recordings.html">Recordings</a>
                 </li>
                 <li class="nav-item"> 
                 <a class="nav-link" href="metronome.html">Metronome</a>
@@ -36,6 +36,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 <li class="nav-item"> 
                 <a class="nav-link" href="Foucault’s concept of genealogy.html">Foucault</a>
                 </li>
+                <li class="nav-item">
+                <a class="nav-link" href="work_samples.html">Work Samples </a>
                 <li class="nav-item">
                     <a class="nav-link" href="contact.html">Contact</a>
                 </li>
