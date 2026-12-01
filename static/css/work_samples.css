@@ -87,9 +87,9 @@ body.services-page {
 
 /* ===== INDIVIDUAL VIDEO ADJUSTMENTS ===== */
 
-/* .project-row:nth-child(4) .project-background video {
+/* .project-row:nth-child(2) .project-background video {
     object-fit: contain;
-    transform: scale(2.8);
+    transform: scale(2.3);
 } */
 
 /* ===== PROJECT NUMBER ===== */
@@ -305,6 +305,10 @@ body.services-page {
         height: 100%;
         object-fit: cover;
         transform: none;
+    }
+    .project-row:nth-child(2) .project-background video {
+        object-fit: contain;
+        transform: scale(2.1);
     }
 }
 
