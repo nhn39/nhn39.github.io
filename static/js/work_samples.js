@@ -4,7 +4,7 @@ const projects = [
         subtitle: "Transcribed for Solo Piano",
         roles: ["Transcription", "Piano Performance", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/prokofiev.jpg",
-        preview: "static/video/previews/prokofiev.mp4",
+        preview: "static/video/prokofiev.mp4",
         fullVideo: "",
     },
 
@@ -50,7 +50,7 @@ const projects = [
         roles: ["Short Film", "Filming", "Editing"],
         thumbnail: "static/img/work_samples/one_form_away.jpg",
         preview: "static/video/one_form_away.mp4",
-        fullVideo: "",
+        fullVideo: "https://youtube.com/shorts/C2A4vhWWVY8?si=k3e5OmlSMdDFn9Nz",
     },
 ];
 
