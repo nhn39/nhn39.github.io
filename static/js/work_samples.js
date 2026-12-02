@@ -5,8 +5,7 @@ const projects = [
         roles: ["Transcription", "Piano Performance", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/prokofiev.jpg",
         preview: "static/video/prokofiev.mp4",
-        fullVideo:
-            "https://drive.google.com/file/d/173UV2B3o69m1cgV1Rs_KRa1PPpLPHiuo/view?usp=sharing",
+        fullVideo: "https://youtube.com/shorts/MqwTYScDGdE",
     },
 
     {
@@ -15,8 +14,7 @@ const projects = [
         roles: ["Collaborative Piano"],
         thumbnail: "static/img/work_samples/beethoven.jpg",
         preview: "static/video/beethoven.mp4",
-        fullVideo:
-            "https://drive.google.com/file/d/1xPRYaWs0OxowgeL25wzEH3NWRmOkuZRd/view?usp=sharing",
+        fullVideo: "https://youtu.be/f0glPnA4fwM",
     },
 
     {
@@ -25,8 +23,7 @@ const projects = [
         roles: ["Piano Concerto", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/rachmaninoff.jpg",
         preview: "static/video/rachmaninoff.mp4",
-        fullVideo:
-            "https://drive.google.com/file/d/1uyG_mb6FZ5uF8bQoqt1zbR4Zy-Xpf7E-/view?usp=drive_link",
+        fullVideo: "https://youtu.be/nJPvXn2a6Xw",
     },
 
     {
@@ -53,8 +50,17 @@ const projects = [
         roles: ["Short Film", "StoryBoard", "Filming", "Editing"],
         thumbnail: "static/img/work_samples/one_form_away.jpg",
         preview: "static/video/one_form_away.mp4",
-        fullVideo: "https://youtube.com/shorts/C2A4vhWWVY8?si=k3e5OmlSMdDFn9Nz",
+        fullVideo: "https://youtube.com/shorts/C2A4vhWWVY8",
     },
+
+    // {
+    //     title: "Motion Design",
+    //     subtitle: "",
+    //     roles: ["Motion Design"],
+    //     thumbnail: "static/img/work_samples/motion_design.jpg",
+    //     preview: "static/video/motion_design.mp4",
+    //     fullVideo: "https://youtube.com/shorts/mN1tE97wZzE",
+    // },
 ];
 
 /* ===== LOAD PROJECTS ===== */
@@ -189,11 +195,84 @@ document.querySelectorAll(".project-row").forEach((row, index) => {
     });
 });
 
-/* ===== VIDEO NAVIGATION ===== */
+/* ===== VIDEO MODAL ===== */
+
+const videoModal = document.getElementById("video-modal");
+const videoPlayer = document.getElementById("video-modal-player");
+const videoClose = document.getElementById("video-modal-close");
+const videoContent = document.querySelector(".video-modal-content");
+
+let previousOverflow = "";
+
+/* ===== CONVERT YOUTUBE LINKS ===== */
+
+function getEmbedUrl(link) {
+    const url = new URL(link);
+    let videoId;
+
+    if (url.hostname === "youtu.be") {
+        videoId = url.pathname.split("/")[1];
+    } else if (url.pathname.startsWith("/shorts/")) {
+        videoId = url.pathname.split("/")[2];
+    } else {
+        videoId = url.searchParams.get("v");
+    }
+
+    if (!videoId || !/^[a-zA-Z0-9_-]{11}$/.test(videoId)) {
+        return null;
+    }
+
+    return `https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1&rel=0`;
+}
+
+/* ===== OPEN VIDEO ===== */
 
 function openProjectVideo(link) {
-    window.open(link, "_blank", "noopener,noreferrer");
+    const embedUrl = getEmbedUrl(link);
+
+    if (!embedUrl) return;
+
+    previousOverflow = document.body.style.overflow;
+
+    // Adjust player for YouTube Shorts
+
+    videoContent.classList.toggle("is-vertical", new URL(link).pathname.startsWith("/shorts/"));
+
+    videoModal.hidden = false;
+    videoPlayer.src = embedUrl;
+
+    document.body.style.overflow = "hidden";
+
+    videoClose.focus();
 }
+
+/* ===== CLOSE VIDEO ===== */
+
+function closeVideoModal() {
+    videoModal.hidden = true;
+
+    // Stop video playback
+
+    videoPlayer.src = "about:blank";
+
+    document.body.style.overflow = previousOverflow;
+}
+
+/* ===== MODAL CONTROLS ===== */
+
+videoClose.addEventListener("click", closeVideoModal);
+
+videoModal.addEventListener("click", (event) => {
+    if (event.target === videoModal) {
+        closeVideoModal();
+    }
+});
+
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !videoModal.hidden) {
+        closeVideoModal();
+    }
+});
 
 /* ===== SYNCHRONIZED VIDEO PROGRESS ===== */
 
