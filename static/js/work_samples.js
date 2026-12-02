@@ -53,14 +53,14 @@ const projects = [
         fullVideo: "https://youtube.com/shorts/C2A4vhWWVY8",
     },
 
-    // {
-    //     title: "Motion Design",
-    //     subtitle: "",
-    //     roles: ["Motion Design"],
-    //     thumbnail: "static/img/work_samples/motion_design.jpg",
-    //     preview: "static/video/motion_design.mp4",
-    //     fullVideo: "https://youtube.com/shorts/mN1tE97wZzE",
-    // },
+    {
+        title: "Motion Design",
+        subtitle: "",
+        roles: ["Motion Design"],
+        thumbnail: "static/img/work_samples/motion_design.jpg",
+        preview: "static/video/motion_design.mp4",
+        fullVideo: "https://youtu.be/1dh2y28BODk?si=EfjftRAxNF_35HFv",
+    },
 ];
 
 /* ===== LOAD PROJECTS ===== */
