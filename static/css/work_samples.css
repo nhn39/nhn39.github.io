@@ -449,3 +449,13 @@ body.services-page {
 .video-modal-close:hover {
     color: #e8c36a;
 }
+
+/* ===== MOBILE MODAL BACKGROUND ===== */
+
+@media (max-width: 768px) {
+    .video-modal {
+        background: rgba(0, 0, 0, 0.68);
+        backdrop-filter: none;
+        -webkit-backdrop-filter: none;
+    }
+}
