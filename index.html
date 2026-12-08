@@ -1,70 +1,73 @@
 <!-- Nam Nguyen : portfolio website-->
 <!doctype html>
 <html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <head>
+        <script src="static/js/analytics.js"></script>
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Portfolio</title>
+        <!-- <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
         <link rel="stylesheet" href="static/css/base.css"> -->
-    <!-- Include in the <head> section of your HTML -->
-    <link
-      rel="stylesheet"
-      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
-    />
-    <!-- <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+        <!-- Include in the <head> section of your HTML -->
+        <link
+            rel="stylesheet"
+            href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        />
+        <!-- <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script> -->
-    <link rel="stylesheet" href="static/css/base.css" />
-    <script src="static/js/loadNavBar.js"></script>
-    
-  
-  </head>
+        <link rel="stylesheet" href="static/css/base.css" />
+        <script src="static/js/loadNavBar.js"></script>
+    </head>
 
-  <body class="home-page">
- <!-- <header>
+    <body class="home-page">
+        <!-- <header>
       
         <video id="background-video" autoplay muted loop playsinline>
             <source src="static/img/horizon_1.mp4" type="video/mp4">
         </video>
       </header>
     </header> -->
- 
-<header class="intro-carousel">
 
-  <!-- Slide 1:  current video -->
-  <div class="intro-slide active">
-    <video id="intro-video" autoplay muted loop playsinline poster ="static/img/piano_snapshot.jpg">
-<!-- <source src="static/img/piano_1.mp4" type="video/mp4"> -->
-    </video>
-  </div>
+        <header class="intro-carousel">
+            <!-- Slide 1:  current video -->
+            <div class="intro-slide active">
+                <video
+                    id="intro-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    poster="static/img/piano_snapshot.jpg"
+                >
+                    <!-- <source src="static/img/piano_1.mp4" type="video/mp4"> -->
+                </video>
+            </div>
 
-  <!-- Slide 2 -->
-  <div class="intro-slide">
-    <img src="static/img/milky_way_maple_glen.jpg" alt="Astrophotography">
-    
-  </div>
+            <!-- Slide 2 -->
+            <div class="intro-slide">
+                <img src="static/img/milky_way_maple_glen.jpg" alt="Astrophotography" />
+            </div>
 
-  <!-- Slide 3 -->
-  <div class="intro-slide">
-    <img src="static/img/background.gif" alt="gif">
-  </div>
+            <!-- Slide 3 -->
+            <div class="intro-slide">
+                <img src="static/img/background.gif" alt="gif" />
+            </div>
 
+            <!-- Left/right arrows -->
+            <button class="intro-prev" aria-label="Previous slide">‹</button>
+            <button class="intro-next" aria-label="Next slide">›</button>
 
-  <!-- Left/right arrows -->
-  <button class="intro-prev" aria-label="Previous slide">‹</button>
-  <button class="intro-next" aria-label="Next slide">›</button>
+            <!-- Dots -->
+            <div class="intro-dots">
+                <button class="intro-dot active" data-slide="0" aria-label="Slide 1"></button>
+                <button class="intro-dot" data-slide="1" aria-label="Slide 2"></button>
+                <button class="intro-dot" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+            <p class="home-copyright">Copyright © Nam Hoang Nguyen 2024</p>
+        </header>
 
-
-  <!-- Dots -->
-  <div class="intro-dots">
-    <button class="intro-dot active" data-slide="0" aria-label="Slide 1"></button>
-    <button class="intro-dot" data-slide="1" aria-label="Slide 2"></button>
-    <button class="intro-dot" data-slide="2" aria-label="Slide 3"></button>
-  </div>
-<p class = "home-copyright">Copyright © Nam Hoang Nguyen 2024</p>
-</header>
-
-    <script src="static/js/introCarousel.js"></script>
-  </body>
+        <script src="static/js/introCarousel.js"></script>
+    </body>
 </html>
