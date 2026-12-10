@@ -5,7 +5,7 @@ const projects = [
         roles: ["Transcription", "Piano Performance", "Recording", "Multicam Editing"],
         thumbnail: "static/img/work_samples/prokofiev.jpg",
         preview: "static/video/prokofiev.mp4",
-        fullVideo: "https://youtube.com/shorts/MqwTYScDGdE",
+        fullVideo: "https://www.youtube.com/shorts/9r__JPx6ipU",
     },
 
     {
