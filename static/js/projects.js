@@ -383,7 +383,6 @@ function createProjectCard(project) {
             tags.appendChild(createElement("span", "project-tag", tag));
         });
 
-        // details.appendChild(tags);
         details.appendChild(tags);
     }
 
