@@ -1,0 +1,211 @@
+/* ========================================
+   PROJECTS DARK MODE
+======================================== */
+
+body.projects-dark {
+    background: #121212;
+    color: #e0e0e0;
+    color-scheme: dark;
+    min-height: 100vh;
+}
+
+.projects-dark .projects-page {
+    background: transparent;
+    color: #e0e0e0;
+}
+
+.projects-dark .projects-header {
+    background: transparent;
+    color: #eee;
+}
+
+.projects-dark .projects-header p {
+    color: #aaa;
+}
+
+/* ========================================
+   CATEGORY FILTERS
+======================================== */
+
+.projects-dark .category-button {
+    background: transparent;
+    color: #aaa;
+    border-color: transparent;
+}
+
+.projects-dark .category-button img {
+    filter: invert(1) brightness(1.5) contrast(1.3);
+    opacity: 1;
+}
+
+.projects-dark .category-button:hover {
+    background: #222;
+    color: #fff;
+}
+
+.projects-dark .category-button.active {
+    background: #292929;
+    border-color: #777;
+    color: #fff;
+}
+
+.projects-dark .category-button.active::after {
+    background: #ddd;
+    color: #111;
+}
+
+.projects-dark .category-button:focus-visible {
+    outline-color: #aaa;
+}
+
+/* ========================================
+   STATUS FILTERS
+======================================== */
+
+.projects-dark .status-filter {
+    background: #1c1c1c;
+    color: #aaa;
+    border: 1px solid #333;
+    border-radius: 5px;
+    padding: 8px 14px;
+    transition: 0.2s ease;
+}
+
+.projects-dark .status-filter:hover {
+    background: #292929;
+    color: #fff;
+}
+
+.projects-dark .status-filter.active {
+    background: #383838;
+    border-color: #777;
+    color: #fff;
+}
+
+/* ========================================
+   SEARCH AND SORT
+======================================== */
+
+.projects-dark #project-search,
+.projects-dark #project-sort {
+    background: #1c1c1c;
+    border: 1px solid #383838;
+    color: #ddd;
+    border-radius: 5px;
+    padding: 10px 12px;
+}
+
+.projects-dark #project-search::placeholder {
+    color: #999;
+}
+
+.projects-dark #project-search:focus,
+.projects-dark #project-sort:focus {
+    outline: 1px solid #888;
+}
+
+.projects-dark #project-count {
+    color: #aaa;
+}
+
+/* ========================================
+   PROJECT CARDS
+======================================== */
+
+.projects-dark .project-card {
+    background: #1c1c1c;
+    border-color: #333;
+}
+
+.projects-dark .project-card-header {
+    background: #1c1c1c;
+    color: #eee;
+}
+
+.projects-dark .project-card-header:not(.has-thumbnail):hover {
+    background: #252525;
+}
+
+.projects-dark .project-title {
+    color: #eee;
+}
+
+.projects-dark .project-category {
+    color: #aaa;
+}
+
+.projects-dark .project-status {
+    color: #bbb;
+}
+
+/* ========================================
+   PHOTOGRAPHIC COVERS
+======================================== */
+
+.projects-dark .project-card-header.has-thumbnail {
+    background: #111;
+}
+
+.projects-dark .has-thumbnail .project-title,
+.projects-dark .has-thumbnail .project-category,
+.projects-dark .has-thumbnail .project-status {
+    color: #fff;
+}
+
+/* ========================================
+   EXPANDABLE DETAILS
+======================================== */
+
+.projects-dark .project-card > .project-details:not([hidden]) {
+    background: #191919;
+    color: #ccc;
+    border-top: 1px solid #333;
+}
+
+.projects-dark .project-description {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+.projects-dark .repertoire-heading {
+    color: #eee;
+}
+
+.projects-dark .project-period {
+    color: #aaa;
+}
+
+/* ========================================
+   PROJECT TAGS
+======================================== */
+
+.projects-dark .project-tag {
+    background: #292929;
+    border-color: #3d3d3d;
+    color: #bbb;
+}
+
+/* ========================================
+   PROJECT LINKS
+======================================== */
+
+.projects-dark .project-link {
+    color: #ddd;
+    text-decoration: underline;
+}
+
+.projects-dark .project-link:hover {
+    color: #fff;
+}
+
+/* ========================================
+   OTHER STATES
+======================================== */
+
+.projects-dark .empty-state {
+    color: #aaa;
+}
+
+.projects-dark .project-card-header:focus-visible {
+    outline-color: #aaa;
+}
