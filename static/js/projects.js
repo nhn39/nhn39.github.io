@@ -68,7 +68,40 @@ async function loadProjects() {
 /* ========================================
    HELPER FUNCTION
 ======================================== */
+document.addEventListener("DOMContentLoaded", () => {
+    const button = document.getElementById("theme-toggle");
+    const icon = document.getElementById("theme-icon");
 
+    if (!button || !icon) {
+        console.error("Theme toggle elements not found.");
+        return;
+    }
+
+    function applyTheme(isDark) {
+        document.body.classList.toggle("projects-dark", isDark);
+
+        icon.textContent = isDark ? "☀" : "☾";
+
+        const label = isDark ? "Switch to light mode" : "Switch to dark mode";
+
+        button.title = label;
+        button.setAttribute("aria-label", label);
+    }
+
+    // Restore saved preference. Default to dark mode.
+    const savedTheme = localStorage.getItem("projects-theme");
+
+    applyTheme(savedTheme !== "light");
+
+    // Handle button clicks.
+    button.addEventListener("click", () => {
+        const isDark = !document.body.classList.contains("projects-dark");
+
+        applyTheme(isDark);
+
+        localStorage.setItem("projects-theme", isDark ? "dark" : "light");
+    });
+});
 function createElement(tag, className, text) {
     const element = document.createElement(tag);
 

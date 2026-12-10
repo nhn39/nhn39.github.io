@@ -376,3 +376,43 @@
 .project-card > .project-details[hidden] {
     display: none;
 }
+
+/* ========================================
+   INLINE THEME TOGGLE
+======================================== */
+
+.projects-header {
+    padding-right: 0;
+}
+
+.projects-heading-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.projects-heading-row h1 {
+    margin: 0;
+}
+
+#theme-toggle {
+    position: static;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+
+    font-size: 20px;
+    border-radius: 50%;
+}
+
+.projects-header p {
+    margin-top: 10px;
+}
+.projects-heading-row {
+    justify-content: space-between;
+}
