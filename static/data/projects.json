@@ -123,5 +123,52 @@
         "targetPeriod": "March 29, 2027",
         "repertoire": ["Franz Liszt — Sonata in B minor, S. 178"],
         "links": []
+    },
+
+    {
+        "id": "benny-website",
+        "title": "Benny — Personal Website",
+        "status": "ongoing",
+        "categories": ["Coding"],
+        "tags": [
+            "Web Development",
+            "Web Design",
+            "Photography",
+            "Digital Archive",
+            "Personal Project",
+            "Benny"
+        ],
+        "description": "A personal website dedicated to Benny, preserving his life, memories, photographs, and stories through a digital archive.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "links": [
+            {
+                "label": "Visit Website",
+                "url": "https://www.namnguyenhoang.com/benny-website/"
+            }
+        ]
+    },
+
+    {
+        "id": "benny-film",
+        "title": "Benny — Every Second Counts",
+        "status": "ongoing",
+        "categories": ["Filming", "Post-Production"],
+        "tags": [
+            "Documentary",
+            "Videography",
+            "Video Editing",
+            "Visual Storytelling",
+            "Personal Project",
+            "Benny"
+        ],
+        "description": "A personal documentary film chronicling Benny's life, his journey through illness, and the memories we shared. The project seeks to preserve his story through archival footage and visual storytelling.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "links": []
     }
 ]
