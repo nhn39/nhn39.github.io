@@ -1,0 +1,127 @@
+[
+    {
+        "id": "wsie",
+        "title": "WSIE — What Should I Eat?",
+        "status": "completed",
+        "categories": ["Coding"],
+        "tags": ["Web Development", "Software Engineering"],
+        "description": "A recipe search application that assists individuals with dietary restrictions in finding diverse recipes. Users can customize dietary restrictions, search recipes, and save their favorite recipes.",
+        "thumbnail": "",
+        "startDate": "2024-01",
+        "endDate": "2024-06",
+        "lastUpdated": "2024-06",
+        "links": [
+            {
+                "label": "Visit Website",
+                "url": "http://whatshouldieat.org/"
+            }
+        ]
+    },
+    {
+        "id": "instagram-clone",
+        "title": "Instagram Clone",
+        "status": "on-hold",
+        "categories": ["Coding"],
+        "tags": ["Web Development", "GitHub Pages"],
+        "description": "An Instagram-inspired web application hosted on GitHub Pages using a custom subdomain.",
+        "thumbnail": "",
+        "startDate": "2024-07",
+        "endDate": null,
+        "lastUpdated": "2024-10",
+        "links": [
+            {
+                "label": "Visit Website",
+                "url": "https://benny.namnguyenhoang.com"
+            }
+        ]
+    },
+    {
+        "id": "vietnamese-piano-music",
+        "title": "Lecture Recital: Vietnamese Piano Music",
+        "status": "completed",
+        "categories": ["Music", "Research", "Filming"],
+        "tags": [
+            "Piano",
+            "Lecture Recital",
+            "Vietnamese Music",
+            "Music Research",
+            "Videography",
+            "Video Editing",
+            "Post-Production"
+        ],
+        "description": "A lecture recital exploring Vietnamese piano repertoire through musical performance and discussion.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "links": []
+    },
+    {
+        "id": "kabalevsky-concerto-3",
+        "title": "Kabalevsky — Piano Concerto No. 3",
+        "status": "ongoing",
+        "categories": ["Music"],
+        "tags": ["Piano", "Concerto", "Repertoire Study"],
+        "description": "Learning Dmitri Kabalevsky's Piano Concerto No. 3 in D major, Op. 50.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "repertoire": ["Kabalevsky — Piano Concerto No. 3, Op. 50"],
+        "links": []
+    },
+    {
+        "id": "solo-recital-2027-02",
+        "title": "Solo Recital I — Violin Repertoire Transcriptions",
+        "status": "planning",
+        "categories": ["Music"],
+        "tags": ["Piano", "Solo Recital", "Transcription"],
+        "description": "A solo piano recital exploring piano transcriptions of repertoire originally written for violin.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "targetPeriod": "March 8, 2027",
+        "repertoire": [
+            "César Franck — Violin Sonata in A major",
+            "Johannes Brahms — Violin Sonata No. 1, Op. 78",
+            "Additional repertoire TBD"
+        ],
+        "links": []
+    },
+    {
+        "id": "solo-recital-2027-03",
+        "title": "Solo Recital II — Mixed Repertoire",
+        "status": "planning",
+        "categories": ["Music"],
+        "tags": ["Piano", "Solo Recital"],
+        "description": "A solo piano recital featuring repertoire from different musical periods.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "targetPeriod": "February 1, 2027",
+        "repertoire": [
+            "Franz Liszt — Rhapsodie espagnole",
+            "Johann Sebastian Bach — TBD",
+            "Beethoven or Mozart — TBD",
+            "Twentieth-century repertoire — TBD"
+        ],
+        "links": []
+    },
+    {
+        "id": "solo-recital-2027-04",
+        "title": "Solo Recital III — Liszt Sonata in B Minor",
+        "status": "planning",
+        "categories": ["Music"],
+        "tags": ["Piano", "Solo Recital", "Romantic Music"],
+        "description": "A solo piano recital featuring Franz Liszt's Sonata in B minor.",
+        "thumbnail": "",
+        "startDate": null,
+        "endDate": null,
+        "lastUpdated": null,
+        "targetPeriod": "March 29, 2027",
+        "repertoire": ["Franz Liszt — Sonata in B minor, S. 178"],
+        "links": []
+    }
+]

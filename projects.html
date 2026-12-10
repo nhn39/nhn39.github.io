@@ -1,4 +1,4 @@
-<html>
+<!-- <html>
     <head>
         <script src="static/js/analytics.js"></script>
 
@@ -33,4 +33,79 @@
             <a href="https://benny.namnguyenhoang.com"> click here to go to instagram clone</a>
         </div>
     </main>
+</html> -->
+
+<!doctype html>
+<html lang="en">
+    <head>
+        <script src="static/js/analytics.js"></script>
+
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Projects | NAM Creative Arts</title>
+
+        <!-- Bootstrap -->
+        <link
+            rel="stylesheet"
+            href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        />
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="static/css/base.css" />
+        <link rel="stylesheet" href="static/css/projects.css" />
+
+        <!-- JavaScript -->
+        <script src="static/js/loadNavBar.js"></script>
+        <script src="static/js/projects.js" defer></script>
+    </head>
+
+    <body>
+        <main class="projects-page">
+            <!-- Page heading -->
+            <header class="projects-header">
+                <h1>Projects</h1>
+                <p>An evolving collection of creative, technical, and artistic projects.</p>
+            </header>
+
+            <!-- Category icons: multiple selections allowed -->
+            <div
+                class="category-filters"
+                id="category-filters"
+                role="group"
+                aria-label="Filter by project categories"
+            ></div>
+
+            <!-- Project status filters -->
+            <div
+                class="status-filters"
+                id="status-filters"
+                role="group"
+                aria-label="Filter by project status"
+            ></div>
+
+            <!-- Search and sorting -->
+            <div class="project-controls">
+                <input
+                    type="search"
+                    id="project-search"
+                    placeholder="Search projects..."
+                    aria-label="Search projects"
+                />
+
+                <select id="project-sort" aria-label="Sort projects">
+                    <option value="updated">Recently Updated</option>
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="alphabetical">Alphabetical</option>
+                </select>
+            </div>
+
+            <!-- Number of matching projects -->
+            <div id="project-count" aria-live="polite"></div>
+
+            <!-- Dynamically generated project cards -->
+            <section id="project-list" class="project-grid" aria-label="Projects"></section>
+        </main>
+    </body>
 </html>
