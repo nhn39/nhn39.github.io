@@ -1,23 +1,69 @@
-<html>
+<!doctype html>
+<html lang="en">
     <head>
         <script src="static/js/analytics.js"></script>
 
+        <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Contact | NAM Creative Arts</title>
 
         <link
             rel="stylesheet"
             href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
         />
+
         <link rel="stylesheet" href="static/css/base.css" />
         <script src="static/js/loadNavBar.js"></script>
     </head>
-    <h2>Contact</h2>
-    <form action="https://formspree.io/f/mjvnlwzo" method="POST">
-        <input type="text" name="name" placeholder="Your Name" required />
 
-        <input type="email" name="email" placeholder="Your Email" required />
+    <body>
+        <main class="container py-5">
+            <h2>Contact</h2>
 
-        <textarea name="message" placeholder="Your Message"></textarea>
-        <button type="submit">Send</button>
-    </form>
+            <p>For inquiries or correspondence, feel free to get in touch.</p>
+
+            <form action="https://formspree.io/f/mjvnlwzo" method="POST">
+                <div class="form-group">
+                    <input
+                        class="form-control"
+                        type="text"
+                        name="name"
+                        placeholder="Your Name"
+                        aria-label="Your Name"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <input
+                        class="form-control"
+                        type="email"
+                        name="email"
+                        placeholder="Your Email"
+                        aria-label="Your Email"
+                        required
+                    />
+                </div>
+
+                <div class="form-group">
+                    <textarea
+                        class="form-control"
+                        name="message"
+                        placeholder="Your Message"
+                        aria-label="Your Message"
+                        rows="5"
+                        required
+                    ></textarea>
+                </div>
+
+                <button class="btn btn-dark" type="submit">Send</button>
+            </form>
+
+            <p class="mt-4">
+                Email:
+                <a href="mailto:hoangnamtbp@gmail.com"> hoangnamtbp@gmail.com </a>
+            </p>
+        </main>
+    </body>
 </html>
