@@ -139,7 +139,7 @@
             "Benny"
         ],
         "description": "A personal website dedicated to Benny, preserving his life, memories, photographs, and stories through a digital archive.",
-        "thumbnail": "",
+        "thumbnail": "static/img/IMG_1886.jpg",
         "startDate": null,
         "endDate": null,
         "lastUpdated": null,
@@ -165,7 +165,7 @@
             "Benny"
         ],
         "description": "A personal documentary film chronicling Benny's life, his journey through illness, and the memories we shared. The project seeks to preserve his story through archival footage and visual storytelling.",
-        "thumbnail": "",
+        "thumbnail": "static/img/IMG_8562.png",
         "startDate": null,
         "endDate": null,
         "lastUpdated": null,

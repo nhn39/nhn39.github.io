@@ -497,3 +497,28 @@ img {
 
   margin: 0 auto;
 }
+
+/* ===== BENNY CAROUSEL SLIDE ===== */
+
+.intro-slide.benny-slide {
+    background: #000;
+    overflow: hidden;
+}
+
+.benny-slide .benny-background {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(10px) brightness(0.8);
+    transform: scale(1.15);
+}
+
+.benny-slide .benny-foreground {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 1;
+}

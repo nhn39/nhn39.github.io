@@ -280,7 +280,24 @@ function createProjectCard(project) {
 
     /* Project thumbnail */
 
+    // if (project.thumbnail) {
+    //     const image = createElement("img", "project-thumbnail");
+
+    //     image.src = project.thumbnail;
+    //     image.alt = "";
+    //     image.loading = "lazy";
+
+    //     image.addEventListener("error", () => {
+    //         image.remove();
+    //     });
+
+    //     header.appendChild(image);
+    // }
+    /* Project thumbnail */
+
     if (project.thumbnail) {
+        header.classList.add("has-thumbnail");
+
         const image = createElement("img", "project-thumbnail");
 
         image.src = project.thumbnail;
@@ -289,6 +306,7 @@ function createProjectCard(project) {
 
         image.addEventListener("error", () => {
             image.remove();
+            header.classList.remove("has-thumbnail");
         });
 
         header.appendChild(image);
@@ -365,6 +383,7 @@ function createProjectCard(project) {
             tags.appendChild(createElement("span", "project-tag", tag));
         });
 
+        // details.appendChild(tags);
         details.appendChild(tags);
     }
 
