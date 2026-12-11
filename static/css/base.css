@@ -269,39 +269,101 @@ header {
   box-shadow: 0 0 16px rgba(255, 77, 77, 0.8);
 }
 
+/* ========================================
+   HOMEPAGE INTRO CAROUSEL
+======================================== */
+
 .intro-carousel {
     position: relative;
+
     width: 100%;
     height: 100vh;
+    height: 100dvh;
+
     overflow: hidden;
+    background: #000;
+
+    /* Touchscreen swipe and mouse drag */
+    touch-action: pan-y pinch-zoom;
+
+    user-select: none;
+    -webkit-user-select: none;
+
+    cursor: grab;
 }
+
+.intro-carousel:active {
+    cursor: grabbing;
+}
+
+
+/* ========================================
+   CAROUSEL SLIDES
+======================================== */
 
 .intro-slide {
     position: absolute;
     inset: 0;
+
     width: 100%;
     height: 100%;
 
-    opacity: 0;
+    opacity: 1;
     visibility: hidden;
 
-    transition: opacity 0.5s ease;
+    transform: translateX(100%);
+
+    transition: transform 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
+
+    /* will-change: transform; */
 }
 
+
+/* Currently visible slide */
+
 .intro-slide.active {
-    opacity: 1;
     visibility: visible;
+
+    transform: translateX(0);
+
+    z-index: 2;
 }
+
+
+/* Previous slide during transition */
+
+.intro-slide.sliding-out {
+    visibility: visible;
+
+    z-index: 1;
+}
+
+
+/* Carousel media */
 
 .intro-slide video,
 .intro-slide img {
+    display: block;
+
     width: 100%;
     height: 100%;
+
     object-fit: cover;
     object-position: center;
-  display: block;
+
+    -webkit-user-drag: none;
+    user-select: none;
+    pointer-events: none;
 }
 
+
+/* Accessibility: reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    .intro-slide {
+        transition: none;
+    }
+}
 
 /* ARROWS */
 
